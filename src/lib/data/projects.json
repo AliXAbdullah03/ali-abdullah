@@ -1,0 +1,136 @@
+[
+  {
+    "id": "5c3457e5-5bc0-4bec-b641-2e91f85a483d",
+    "title": "Herssa AI Travel Assistant",
+    "description": "Led the development of an AI-powered travel assistant that automates itinerary planning, provides intelligent recommendations, and handles customer interactions through conversational AI.",
+    "image": "/Herssa.jpeg",
+    "hint": "",
+    "url": "https://github.com/AliXAbdullah03",
+    "tags": [
+      "TravelTech",
+      "AI Assistant",
+      "Itinerary Automation",
+      "Conversational AI",
+      "Customer Interaction",
+      "Intelligent Recommendations"
+    ]
+  },
+  {
+    "id": "03272d70-79a1-420d-9dff-ebb9c139efd5",
+    "title": "Office Employee Tracking System",
+    "description": "Deployed an AI-based employee attendance and behavior monitoring system using CCTV feeds and computer vision models to track real-time workforce presence, movements, and compliance.",
+    "image": "/PEOPLE-TRACKING-BIG.png",
+    "hint": "",
+    "url": "https://github.com/AliXAbdullah03",
+    "tags": [
+      "CCTV Analytics",
+      "Computer Vision",
+      "Attendance Tracking",
+      "Behavior Monitoring",
+      "Real-Time AI Systems",
+      "Workforce Analytics"
+    ]
+  },
+  {
+    "id": "37b7a283-e98a-4c21-898c-78ac9112cc3a",
+    "title": "Garage Automation System",
+    "description": "Designed and implemented a smart workshop solution integrating ANPR cameras, service queue management, and AI inspection tools to automate vehicle intake, improve operational efficiency, and enhance service transparency.",
+    "image": "/automation.jpeg",
+    "hint": "",
+    "url": "https://github.com/AliXAbdullah03",
+    "tags": [
+      "ANPR",
+      "Smart Workshops",
+      "AI Inspection",
+      "Queue Management",
+      "Automation",
+      "Computer Vision",
+      "Operations Optimization"
+    ]
+  },
+  {
+    "id": "c40cd452-d8d8-4c3e-bf7b-7e081c68ff0d",
+    "title": "Knex Delivery Services",
+    "description": "Complete Logistics Automation system from Portfolio to booking to tracking and managing shipment to Finance. A comprehensive end-to-end solution that automates the entire logistics workflow including portfolio management, booking systems, real-time shipment tracking, and financial management.",
+    "image": "/1701868924296.jpeg",
+    "hint": "logistics automation",
+    "url": "https://github.com/AliXAbdullah03",
+    "tags": [
+      "Logistics Automation",
+      "Shipment Tracking",
+      "Booking System",
+      "Finance Management",
+      "Portfolio Management",
+      "Supply Chain",
+      "Full-Stack Development"
+    ]
+  },
+  {
+    "id": "7eb41797-6829-4379-9193-dbbf1551d0aa",
+    "title": "Car Dent & Scratch Detection",
+    "description": "Developed an AI-powered computer vision system to detect vehicle dents and scratches in real time, enabling automated inspection, documentation, and reporting for garages and logistics operations.\r\nTags: Computer Vision, Vehicle Inspection, Real-Time Detection, Deep Learning, Automation, Image Processing",
+    "image": "/gallery.jpg",
+    "hint": "",
+    "url": "https://github.com/AliXAbdullah03",
+    "tags": [
+      "Computer Vision",
+      "Vehicle Inspection",
+      "Real-Time Detection",
+      "Deep Learning",
+      "Automation",
+      "Image Processing"
+    ]
+  },
+  {
+    "id": "acd9a5da-3e40-4bd1-bf0d-dfd8900a0759",
+    "title": "AURAAN-Football Academy Management System",
+    "description": "AURAAN is a smart, end-to-end football academy management platform designed to streamline operations, enhance player development, and automate communication. The system includes features such as player registration and profiling, training and match performance tracking, attendance management, team coordination, and automated notifications for parents, coaches, and admins. It leverages AI-driven analytics to evaluate player performance over time, enabling data-backed decisions for training programs and talent development.",
+    "image": "/logo.jpeg",
+    "hint": "footballacademy, smartsystem",
+    "url": "https://auraan.vercel.app/",
+    "tags": [
+      "football",
+      "managementsystem",
+      "academy"
+    ]
+  },
+  {
+    "id": "c7f8e9d0-1b2c-3d4e-5f6a-7b8c9d0e1f2a",
+    "title": "Real-time Accident Detection",
+    "description": "A computer vision system that detects accidents in real-time using standard cameras, enhancing public safety and emergency response times.",
+    "image": "/accident.jpeg",
+    "hint": "traffic accident",
+    "url": "https://github.com/AliXAbdullah03",
+    "tags": [
+      "Computer Vision",
+      "Real-time Detection",
+      "OpenCV"
+    ]
+  },
+  {
+    "id": "a1b2c3d4-e5f6-7a8b-9c0d-e1f2a3b4c5d6",
+    "title": "Sales-Generating AI Chatbot",
+    "description": "A custom AI chatbot that generates sales by understanding user behavior and engaging in persuasive, context-aware conversations.",
+    "image": "/chatbot.jpeg",
+    "hint": "sales chatbot",
+    "url": "https://github.com/AliXAbdullah03",
+    "tags": [
+      "Conversational AI",
+      "NLP",
+      "Sales Automation"
+    ]
+  },
+  {
+    "id": "b3c4d5e6-f7a8-b9c0-d1e2-f3a4b5c6d7e8",
+    "title": "Custom Image Generator for Marketing",
+    "description": "An AI-powered tool designed for marketing teams to generate on-brand, custom images for campaigns, social media, and advertisements instantly.",
+    "image": "/imagegen.jpeg",
+    "hint": "marketing design",
+    "url": "https://github.com/AliXAbdullah03",
+    "tags": [
+      "Generative AI",
+      "Image Generation",
+      "Marketing Tech"
+    ]
+  }
+]

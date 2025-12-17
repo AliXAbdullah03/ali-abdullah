@@ -1,0 +1,64 @@
+{
+  "name": "Ali Abdullah",
+  "bio": "With 4+ years of expertise in AI and Software Engineering, I specialize in building cutting-edge intelligent systems that transform businesses. My passion lies in developing scalable AI solutions, from computer vision to generative AI, that solve complex real-world challenges.",
+  "contact": {
+    "email": "ali.abdullah.222003@gmail.com",
+    "phone": "+971 56 3015516"
+  },
+  "skills": [
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision",
+    "Natural Language Processing",
+    "Generative AI",
+    "Large Language Models",
+    "Neural Networks",
+    "Reinforcement Learning",
+    "Python",
+    "JavaScript/TypeScript",
+    "Java",
+    "C++",
+    "Go",
+    "Rust",
+    "PyTorch",
+    "TensorFlow",
+    "Scikit-learn",
+    "OpenCV",
+    "LangChain",
+    "Hugging Face",
+    "Next.js",
+    "React",
+    "Node.js",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Google Cloud",
+    "Azure",
+    "Git",
+    "CI/CD",
+    "MongoDB",
+    "PostgreSQL"
+  ],
+  "socials": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/AliXAbdullah03"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ali-abdullah-342b27357"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/simply.alphaa"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:ali.abdullah.222003@gmail.com"
+    }
+  ],
+  "statistics": {
+    "yearsExperience": "4+",
+    "teamMembersLed": "20+"
+  }
+}

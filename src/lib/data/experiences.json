@@ -1,0 +1,120 @@
+[
+  {
+    "id": "f5ccb9bd-ce87-4b5e-995a-fb06e88cd9a8",
+    "title": "Software Engineer",
+    "company": "Idea Medicals",
+    "location": "Pakistan/Islamabad",
+    "startDate": "2022-01",
+    "endDate": "2024-07",
+    "type": "Full-time",
+    "description": "As a Full Stack Engineer at Idea Medicals, I was responsible for designing, developing, and deploying end-to-end web solutions to support medical operations and digital services. My work involved building responsive front-end interfaces, developing secure and scalable back-end systems, integrating databases, and ensuring smooth user experiences. I collaborated closely with cross-functional teams to implement new features, optimize performance, and maintain system reliability.",
+    "achievements": [],
+    "technologies": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "FastAPI",
+      "MongoDB",
+      "REST APIs",
+      "Git",
+      "Deployment & CI/CD"
+    ]
+  },
+  {
+    "id": "1",
+    "title": "Senior AI Engineer",
+    "company": "KN EXPRESS UAE",
+    "location": "United Arab Emirates/Dubai",
+    "startDate": "2025-05",
+    "endDate": "",
+    "type": "Full-time",
+    "description": "At KN Express, I handle end-to-end shipping solutions between Philippines, Thailand, and UAE — making international cargo easy, fast, and hassle-free.\r\nAs a Project Manager, I oversee the planning, coordination, and execution of major initiatives — from optimizing pickup & delivery flows to rolling out new digital tools that make operations faster and smarter.\r\nMy focus: efficiency, innovation, and customer experience — ensuring every project delivers real impact to both the business and our clients.\r\nI also lead the development of AYA, our smart sales chatbot that gives real-time rates, checks item restrictions, assists with bookings, and connects customers to our logistics flow — just like talking to a real agent.\r\n",
+    "achievements": [
+      "Architected ML pipeline reducing inference time by 60%",
+      "Led team of 8 engineers in developing computer vision solutions",
+      "Implemented MLOps practices improving model deployment efficiency by 40%"
+    ],
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Nextjs",
+      "TailwindCSS",
+      "Typescript"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Project Manager",
+    "company": "Smart Insight Data Analaysis",
+    "location": "United Arab Emirates/Al Ain",
+    "startDate": "2025-05",
+    "endDate": "",
+    "type": "Freelance",
+    "description": "At Smart Insight Data Analysis, I work as a Project Manager, leading the planning and execution of AI-driven solutions across multiple industries — from logistics and CCTV analytics to chatbot systems and KPI dashboards.\r\n\r\n My role focuses on bridging business goals with technical execution. I oversee end-to-end project lifecycles:\r\n\r\n Scoping & Strategy: Defining clear objectives, timelines, and deliverables with clients and internal teams.\r\n\r\n Team Coordination: Managing cross-functional teams of developers, AI engineers, and designers to keep every milestone on track.\r\n\r\n Quality & Testing: Ensuring every feature meets operational standards through structured QA processes.\r\n\r\n Client Communication: Regular updates, feedback loops, and aligning technical solutions with real business needs.\r\n\r\n Innovation: Driving the integration of AI models (e.g., computer vision, NLP, and automation) into practical, real-world workflows.\r\n\r\n My focus is on turning complex AI ideas into real, usable products that bring measurable impact to operations and decision-making.",
+    "achievements": [
+      "Published 3 papers in NeurIPS and ICML conferences",
+      "Developed novel transformer architecture improving efficiency by 25%",
+      "Mentored 15+ junior researchers and engineers"
+    ],
+    "technologies": [
+      "Programming: Python\r\nDeep Learning: TensorFlow",
+      "Transformers (Hugging Face)\r\nGPU Acceleration: CUDA (NVIDIA)\r\nVersion Control & Collaboration: Git / GitHub"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "AI & Machine Learning Engineer",
+    "company": "AFAQ GROUP OF COMPANIES",
+    "location": "United Arab Emirates/Al Ain",
+    "startDate": "2024-08",
+    "endDate": "2024-10",
+    "type": "Internship",
+    "description": "🧠 Model Development: Working with Python, TensorFlow, and Transformers to train and fine-tune machine learning models for various business applications.\r\n\r\n📊 Data Analysis: Cleaning, preprocessing, and analyzing datasets to generate insights and prepare data pipelines for ML workflows.\r\n\r\n⚙️ Deployment & Optimization: Assisting in testing and optimizing models for real-time performance, leveraging CUDA for GPU acceleration.\r\n\r\n🔄 Collaboration & Version Control: Using Git for team collaboration and maintaining code versions efficiently.\r\n\r\n💡 Research & Innovation: Exploring new AI techniques to integrate into ongoing projects.",
+    "achievements": [
+      "Designed microservices architecture handling 10TB+ daily data",
+      "Implemented real-time ML inference system with <100ms latency",
+      "Reduced infrastructure costs by 30% through optimization"
+    ],
+    "technologies": [
+      "Python",
+      "TensorFlow",
+      "Transformers",
+      "CUDA",
+      "Git",
+      "Pandas",
+      "NumPy",
+      "Data Preprocessing",
+      "Model Training and Deployment"
+    ]
+  },
+  {
+    "id": "4",
+    "title": "AI and Machine Learning Team Lead",
+    "company": "Hermex Travels",
+    "location": "Remote",
+    "startDate": "2024-11",
+    "endDate": "2024-05",
+    "type": "Contract",
+    "description": "As an AI & Machine Learning Team Lead (Contract) at Hermex Travels, I led the development and deployment of AI solutions tailored for the travel industry. My role involved overseeing model design, data strategy, and team coordination to integrate intelligent automation into business workflows. I guided a team of developers in building and optimizing machine learning models, setting up data pipelines, and ensuring efficient deployment to improve operational decision-making and customer experience.",
+    "achievements": [
+      "Built MVP that secured $2M Series A funding",
+      "Developed REST APIs serving 100K+ requests daily",
+      "Collaborated with cross-functional teams in agile environment"
+    ],
+    "technologies": [
+      "Python",
+      "TensorFlow",
+      "Transformers",
+      "CUDA",
+      "Git",
+      "Pandas",
+      "NumPy",
+      "Data Engineering",
+      "Model Training and Deployment"
+    ]
+  }
+]
